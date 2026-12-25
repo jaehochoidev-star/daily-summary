@@ -1,6 +1,6 @@
 # Daily Summary
 
-네 개의 기존 GitHub Pages 사이트를 모아 보여주는 정적 링크 허브입니다. 데이터 수집, 외부 API 호출, 빌드 도구, JavaScript 없이 동작합니다.
+세 개의 기존 GitHub Pages 사이트를 모아 보여주는 정적 링크 허브입니다. 데이터 수집, 외부 API 호출, 빌드 도구, JavaScript 없이 동작합니다.
 
 ## 로컬에서 열기
 
